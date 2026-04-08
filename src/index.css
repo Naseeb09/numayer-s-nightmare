@@ -1,0 +1,236 @@
+@import url('https://fonts.googleapis.com/css2?family=Indie+Flower&family=Special+Elite&display=swap');
+
+:root {
+  --color-bg: #ffffff;
+  --color-text: #1a1a1a;
+  --color-accent: #333;
+  --color-sketch: #000;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--color-bg);
+  /* REVERTED TO PERFECT OG DOTTED BG FOR EVERYTHING */
+  background-image: radial-gradient(#d1d1d1 1.5px, transparent 1.5px);
+  background-size: 25px 25px;
+  color: var(--color-text);
+  font-family: 'Indie Flower', cursive;
+  overflow: hidden;
+  height: 100vh;
+  width: 100vw;
+}
+
+#root {
+  width: 100%;
+  height: 100%;
+}
+
+.sketch-border {
+  border: 2px solid var(--color-sketch);
+  border-radius: 255px 15px 225px 15px/15px 225px 15px 255px;
+  background: white;
+  position: relative;
+  box-shadow: 2px 2px 0px rgba(0,0,0,0.1);
+}
+
+.sketch-button {
+  background: white;
+  border: 2px solid var(--color-sketch);
+  font-family: 'Special Elite', system-ui;
+  padding: 10px 25px;
+  cursor: pointer;
+  border-radius: 255px 15px 225px 15px/15px 225px 15px 255px;
+  transition: all 0.1s ease;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-transform: uppercase;
+}
+
+.sketch-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 4px 4px 0px rgba(0,0,0,1);
+}
+
+.sketch-button:active {
+  transform: translateY(1px);
+  box-shadow: 1px 1px 0px rgba(0,0,0,1);
+}
+
+.title-text {
+  font-family: 'Special Elite', system-ui;
+}
+
+/* Home Screen Fingers */
+.finger-left {
+  display: inline-block;
+  margin-right: 15px;
+  font-size: 2rem;
+}
+.finger-right {
+  display: inline-block;
+  margin-left: 15px;
+  font-size: 2rem;
+  transform: scaleX(-1);
+}
+
+/* UI Panels */
+.info-panel {
+  position: absolute;
+  padding: 12px 20px;
+  background: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 140px;
+}
+
+.stat-label {
+  font-size: 0.8rem;
+  text-decoration: underline;
+  margin-bottom: 2px;
+  font-weight: bold;
+}
+
+.stat-value {
+  font-family: 'Special Elite', monospace;
+  font-size: 1.8rem;
+}
+
+/* Top Progress Bar */
+.progress-container {
+  position: absolute;
+  top: 25px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 55%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+}
+
+.progress-bar-wrapper {
+  width: 100%;
+  height: 20px;
+  border: 3px solid #000;
+  border-radius: 4px;
+  padding: 3px;
+  background: #fff;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #000;
+}
+
+/* CPS Counter */
+.cps-counter {
+  position: absolute;
+  top: 130px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: 'Special Elite', monospace;
+  font-size: 1.1rem;
+  color: #000;
+  z-index: 10;
+}
+
+/* Target Image - ADDED MULTIPLY TO REMOVE WHITE BG */
+.target-image {
+  width: 450px;
+  height: 450px;
+  object-fit: contain;
+  transition: transform 0.05s;
+  mix-blend-mode: multiply;
+}
+
+.floating-number {
+  position: absolute;
+  font-family: 'Special Elite', monospace;
+  font-size: 3.5rem;
+  color: #000;
+  pointer-events: none;
+  z-index: 100;
+}
+
+.patch-notes {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  width: 280px;
+  font-size: 0.8rem;
+  padding: 15px;
+  background: white;
+  transform: rotate(-1deg);
+}
+
+/* Activity Tabs */
+.bottom-nav {
+  position: absolute;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 25px;
+}
+
+/* Weapons Drawer */
+.weapon-bar {
+  position: absolute;
+  bottom: 30px;
+  right: 40px;
+  display: flex;
+  gap: 10px;
+}
+
+.weapon-slot {
+  width: 60px;
+  height: 60px;
+  background: white;
+  border: 2px solid #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.1s;
+  overflow: hidden;
+}
+
+.weapon-slot:hover:not(.locked) {
+  transform: scale(1.1);
+  background: #f9f9f9;
+}
+
+.weapon-slot.active {
+  border-width: 4px;
+  box-shadow: 3px 3px 0px #000;
+}
+
+.weapon-slot.locked {
+  opacity: 0.2;
+  cursor: not-allowed;
+}
+
+/* REMOVE WHITE BG FROM ICONS */
+.weapon-icon-img {
+  width: 90%;
+  height: 90%;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+
+/* Speech Bubble Styles */
+.speech-bubble {
+  position: absolute;
+  background: white;
+  padding: 10px 20px;
+  font-size: 1.2rem;
+  z-index: 150;
+  max-width: 200px;
+  text-align: center;
+  border: 2px solid #000;
+}
