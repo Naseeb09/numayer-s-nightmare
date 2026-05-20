@@ -177,49 +177,55 @@ body {
   gap: 25px;
 }
 
-/* Weapons Drawer */
+/* Weapons Drawer - SOLID WHITE BOXES WITH SKETCHY BORDERS */
 .weapon-bar {
   position: absolute;
   bottom: 30px;
   right: 40px;
   display: flex;
-  gap: 10px;
+  gap: 12px;
 }
 
 .weapon-slot {
-  width: 60px;
-  height: 60px;
+  width: 65px;
+  height: 65px;
   background: white;
-  border: 2px solid #000;
+  border: 3px solid #000;
   display: flex;
   align-items: center;
   justify-content: center;
-  border-radius: 8px;
+  border-radius: 5px 15px 5px 15px / 15px 5px 15px 5px; /* More irregular shape */
   cursor: pointer;
-  transition: all 0.1s;
+  transition: all 0.15s cubic-bezier(0.175, 0.885, 0.32, 1.275);
   overflow: hidden;
+  box-shadow: 3px 3px 0px rgba(0,0,0,1);
 }
 
 .weapon-slot:hover:not(.locked) {
-  transform: scale(1.1);
-  background: #f9f9f9;
+  transform: scale(1.1) rotate(-3deg);
+  background: #fdfdfd;
+  box-shadow: 5px 5px 0px rgba(0,0,0,1);
 }
 
 .weapon-slot.active {
-  border-width: 4px;
-  box-shadow: 3px 3px 0px #000;
+  background: #eee;
+  box-shadow: 1px 1px 0px rgba(0,0,0,1);
+  transform: translateY(2px);
 }
 
 .weapon-slot.locked {
-  opacity: 0.2;
+  opacity: 0.3;
+  filter: grayscale(1);
   cursor: not-allowed;
+  box-shadow: none;
+  background: #f0f0f0;
 }
 
-/* REMOVE WHITE BG FROM ICONS */
 .weapon-icon-img {
-  width: 90%;
-  height: 90%;
+  width: 80%;
+  height: 80%;
   object-fit: contain;
+  /* Since they are nobg, we don't strictly need multiply but it helps keep it sketchy */
   mix-blend-mode: multiply;
 }
 

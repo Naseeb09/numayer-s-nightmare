@@ -15,12 +15,12 @@ interface Weapon {
 }
 
 const WEAPONS: Weapon[] = [
-  { id: 'poke', name: 'Poke', icon: '/weapon_icons/finger.png', unlockAt: 0, power: 1 },
-  { id: 'feather', name: 'Tickle', icon: '/weapon_icons/feather.png', unlockAt: 50, power: 2 },
-  { id: 'acid', name: 'Dissolve', icon: '/weapon_icons/acid_potion.png', unlockAt: 250, power: 5 },
-  { id: 'hammer', name: 'Bonk', icon: '/weapon_icons/hammer.png', unlockAt: 750, power: 10 },
-  { id: 'anchor', name: 'Sink', icon: '/weapon_icons/anchor.png', unlockAt: 1500, power: 25 },
-  { id: 'sword', name: 'Slash', icon: '/weapon_icons/sword.png', unlockAt: 3000, power: 50 },
+  { id: 'poke', name: 'Poke', icon: '/weapon_icons/finger_nobg.png', unlockAt: 0, power: 1 },
+  { id: 'feather', name: 'Tickle', icon: '/weapon_icons/feather_nobg.png', unlockAt: 50, power: 2 },
+  { id: 'acid', name: 'Dissolve', icon: '/weapon_icons/acid_nobg.png', unlockAt: 250, power: 5 },
+  { id: 'hammer', name: 'Bonk', icon: '/weapon_icons/hammer_nobg.png', unlockAt: 750, power: 10 },
+  { id: 'anchor', name: 'Sink', icon: '/weapon_icons/anchor_nobg.png', unlockAt: 1500, power: 25 },
+  { id: 'sword', name: 'Slash', icon: '/weapon_icons/sword_nobg.png', unlockAt: 3000, power: 50 },
 ];
 
 interface Photo {

@@ -151,7 +151,7 @@ class SoundManager {
 
     this.bgmGain = this.ctx.createGain();
     this.bgmGain.gain.setValueAtTime(0, this.ctx.currentTime);
-    this.bgmGain.gain.linearRampToValueAtTime(0.02, this.ctx.currentTime + 1.0);
+    this.bgmGain.gain.linearRampToValueAtTime(0.15, this.ctx.currentTime + 1.0);
     this.bgmGain.connect(this.ctx.destination);
 
     const playNote = (freq: number, time: number, duration: number, wave: OscillatorType = 'triangle', volume = 0.2) => {
